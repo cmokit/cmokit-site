@@ -1,40 +1,87 @@
 ---
-// CMO Kit's privacy policy. It says only what the site and the hosted waitlist do: change it when
-// either starts collecting something new.
+// CMOKit's privacy policy. It says only what the site, the waitlist and the hosted app
+// (app.cmokit.ai, auth.cmokit.ai and the MCP server at mcp.cmokit.ai, all in cmokit/cmokit) actually
+// collect, keep and share: change it, and its date, when any of them starts collecting something new,
+// turns on another way to sign in or adds a service that handles people's data. Meta's app settings
+// link here, and to the deletion instructions at /data-deletion/.
 import Page from '../layouts/Page.astro';
 
-const updated = 'November 18, 2026';
+const updated = 'December 11, 2026';
 ---
 
-<Page title="CMO Kit privacy policy">
+<Page title="CMOKit privacy policy">
   <article class="container"><div class="prose">
-  <h1>CMO Kit privacy policy</h1>
+  <h1>CMOKit privacy policy</h1>
   <p>Last updated {updated}</p>
 
-  <p>cmokit.ai is run by Growth Science LLC, in New York. This policy covers this site and the CMO Kit waitlist. For questions, or to see, correct or delete what we hold about you, write to <a href="mailto:hello@cmokit.ai">hello@cmokit.ai</a>.</p>
+  <p>CMOKit is run by Growth Science LLC, in New York ("we"). This policy covers this site, the CMOKit waitlist and the CMOKit app: the account page at app.cmokit.ai, sign-in at auth.cmokit.ai, and the connector your Claude uses at mcp.cmokit.ai. The waitlist is part of the app. For questions, or to see, correct or delete what we hold about you, write to <a href="mailto:hello@cmokit.ai">hello@cmokit.ai</a>. How to delete your data is also set out on <a href="/data-deletion/">its own page</a>.</p>
 
-  <h2>What we collect</h2>
+  <h2>When you visit this site</h2>
   <ul>
-    <li><strong>When you visit:</strong> once per browser session, the home page tells our waitlist that the page was visited, sending its address. Of that address we keep only a daily count of visits for the page and its campaign tags (the <code>utm_</code> ones, such as which post you came from), with nothing that identifies you. Our host, GitHub Pages, logs each visitor's IP address for security.</li>
-    <li><strong>Meta's Pixel:</strong> every page loads Meta's Pixel, which tells Meta that you viewed the page and, if you join the waitlist, that you joined. It sends Meta the page's address, your browser's details and IP address, and a Meta cookie it sets in your browser, which Meta may link to a Facebook or Instagram account. It doesn't send Meta your email address. We use it to see which of our ads bring people to the waitlist, and to show our ads to people who visited this site.</li>
-    <li><strong>When you join the waitlist:</strong> your email address, when you joined, your own referral code, the code of the person whose link you joined through, if any, and when we let you in. The form also sends the address of the page you joined on, which builds your referral link. Of that address we keep only the page and its campaign tags.</li>
-    <li><strong>If you comment your code on our Reels:</strong> we read the public comments on our recent Reels to match your code to your Instagram username, then keep that username and which of those Reels you commented on.</li>
-    <li><strong>When you email us:</strong> your message and your address.</li>
+    <li><strong>Visit counts:</strong> once per browser session, the home page tells our waitlist that the page was visited, sending its address. Of that address we keep only a daily count of visits for the page and its campaign tags (the <code>utm_</code> ones, such as which post you came from), with nothing that identifies you. Our host, GitHub Pages, logs each visitor's IP address for security.</li>
+    <li><strong>Meta's Pixel:</strong> every page of this site loads Meta's Pixel, which tells Meta that you viewed the page and, if you join the waitlist, that you joined. It sends Meta the page's address, your browser's details and IP address, and a Meta cookie it sets in your browser, which Meta may link to a Facebook or Instagram account. It doesn't send Meta your email address. We use it to see which of our ads bring people to the waitlist, and to show our ads to people who visited this site. So Meta, a third party, collects information about your visits here, and may combine it with what it learns on other sites. To limit this, you can block or delete cookies in your browser, and change your ad preferences in your Facebook or Instagram settings. The app at app.cmokit.ai doesn't load the Pixel.</li>
+    <li><strong>Do Not Track:</strong> this site and the app don't change what they do when your browser sends a Do Not Track or Global Privacy Control signal.</li>
   </ul>
 
+  <h2>When you join a waitlist</h2>
+  <ul>
+    <li><strong>Your entry:</strong> your email address, when you joined, your own referral code, the code of the person whose link you joined through, if any, and when you were let in or declined. The form also sends the address of the page you joined on, which builds your referral link. Of that address we keep only the page and its campaign tags. Your IP address is used to limit how often one address can join, and isn't kept with your entry.</li>
+    <li><strong>If you comment your code on a brand's Reels:</strong> we read the public comments on that brand's recent Reels, with the username and text of each, to match your code to your Instagram account. We keep its username and ID, and how many of those Reels you commented on, and nothing else from the comments.</li>
+    <li><strong>Waitlists run for other brands:</strong> a brand that uses CMOKit can run its own waitlist through it. We keep the same entries for it, and the people who run that brand, and their Claude, can see them. That brand decides who it lets in and what it does with your entry.</li>
+  </ul>
+
+  <h2>When you use CMOKit</h2>
+  <ul>
+    <li><strong>Your account:</strong> which ways you sign in, each service's ID for you, your name, picture and email address where that service gives them. Today you can sign in with GitHub, which gives us its primary verified email address, or with Instagram, which gives us your Instagram account's ID and username and no email address. We also keep the IP address and browser details of each sign-in, the brands you belong to, and which version of the beta terms you accepted, and when.</li>
+    <li><strong>Your brand context:</strong> what you, the other people on your brand and your Claude save about your brand, such as its positioning, audiences, values, voice, examples, what it sells and an address for local ads, with every past version, who proposed and approved each change, and why. A brand sprint's answers are saved here. Because a brand often reflects its founder, this can describe you.</li>
+    <li><strong>Your pieces:</strong> each post planned, drafted, approved, rejected or posted, with its brief, its text, its script, your reasons for rejecting one, the questions you leave on it for your Claude, where and when it was posted, its tracked links, the numbers you report for it and the results counted for it. We keep a record of each step, with who took it.</li>
+    <li><strong>Your footage:</strong> the video clips and voice recordings you upload for a piece, and the Reels CMOKit renders from them. We store them privately and show them to the people on your brand through links that expire after a few hours. We render Reels on our own servers, with no outside service. When you replace a clip, or render a Reel again, we delete the old one.</li>
+    <li><strong>Your Instagram account, if you connect it:</strong> its ID, its username, the Facebook Page linked to it and an access token, which we keep encrypted. We use it to find your recent posts, to read the public comments on your recent Reels (each commenter's username and the text) to match people on your waitlist to the codes they comment, and to read and answer your direct messages.</li>
+    <li><strong>Your Instagram messages:</strong> when you or your Claude open your inbox, we read your latest conversations from Instagram, with each message's sender, text and time, and show them to you. We don't keep them. We keep a reply you draft until it's sent, or until you disconnect Instagram. We send a reply only when you tap Send, and only within the 24 hours Instagram allows.</li>
+    <li><strong>Your Meta ad account, if you connect it:</strong> the ad accounts, Pages and Instagram accounts you share with CMOKit, with an access token we keep encrypted. When you approve a boost, we create the campaign and ad in your ad account, and keep a record of it: the post, the budget, the spend limit and audience you approved, who proposed and approved it, Meta's IDs for it and its results. Meta charges your ad account directly. We never see or keep your card.</li>
+    <li><strong>Your event platform, if you connect it:</strong> your Luma calendar's ID and name, and its API key, which we keep encrypted. We read your events and their guest lists to count registrations, check-ins and revenue for each piece, and keep only those counts. We don't keep your events or your guests' details.</li>
+    <li><strong>The people on your brand:</strong> when you invite someone, we keep the invitation until it's accepted or expires after 7 days. We don't email it: you share the link yourself. Everyone on a brand can see and change everything it holds, invite others and remove them.</li>
+    <li><strong>Your Claude:</strong> when your Claude first connected to each brand. What CMOKit shows your Claude, such as your brand context, your pieces, your waitlist and your messages, then sits in your conversation with Claude, under your own agreement with Anthropic. We also keep a record of the last few hundred taps on CMOKit's cards in Claude, without names, to find and fix faults.</li>
+  </ul>
+
+  <h2>When you email us</h2>
+  <p>Your message and your address.</p>
+
   <h2>How we use it</h2>
-  <p>To keep the waitlist, rank it by how many people joined through each person's link and how many of our Reels each person commented on, see which posts bring people in and what share of visitors join, let you into the beta when your spot opens, and answer your email. We don't sell it. The only advertising use is Meta's Pixel, described above, for our own ads.</p>
+  <p>To run the waitlist, rank it by how many people joined through each person's link and how many of the brand's Reels each person commented on, see which posts bring people in and what share of visitors join, and let you into the beta when your spot opens. To sign you in, keep your brand's records, connect the accounts you choose, make and render your posts, read and answer your messages when you ask, run the boosts you approve, and show you which posts brought people in. To keep CMOKit running and secure, and to answer your email. We don't sell your information, and we don't use it to decide anyone's eligibility for anything. The only advertising use is Meta's Pixel on this site, described above, for our own ads.</p>
 
   <h2>Who handles it for us</h2>
   <ul>
-    <li><strong>GitHub</strong> hosts this site.</li>
-    <li><strong>Cloudflare</strong> runs app.cmokit.ai, which keeps the waitlist and limits how often one address can join.</li>
-    <li><strong>Meta</strong> runs Instagram, where we read the comments on our Reels, and receives what its Pixel collects on this site, under <a href="https://www.facebook.com/privacy/policy/">Meta's own privacy policy</a>.</li>
+    <li><strong>Cloudflare</strong> runs app.cmokit.ai, auth.cmokit.ai and mcp.cmokit.ai, stores everything the app keeps, including your footage and our backups, limits how often one address can join a waitlist, and keeps logs of requests to the app, for up to 7 days, to run and secure it.</li>
+    <li><strong>GitHub</strong> hosts this site, and is a way to sign in if you choose it.</li>
+    <li><strong>Meta</strong> runs Instagram and Facebook. Instagram is a way to sign in, and, when you connect your accounts, we read and send through Meta as described above. Meta also receives what its Pixel collects on this site. It handles all of this under <a href="https://www.facebook.com/privacy/policy/">Meta's own privacy policy</a>.</li>
+    <li><strong>Luma</strong> holds your events, if you connect it, and we read them as described above.</li>
+    <li><strong>Anthropic</strong> runs Claude, which you use CMOKit through. What CMOKit shows your Claude is handled under your own agreement with Anthropic.</li>
     <li><strong>Google Workspace</strong> holds email sent to hello@cmokit.ai.</li>
   </ul>
+  <p>We may also disclose information when the law requires it, or to protect CMOKit, its users or others from fraud or abuse.</p>
+
+  <h2>How we protect it</h2>
+  <p>Access tokens and API keys for the accounts you connect are encrypted before we store them. Sign-in codes and the tokens we issue are stored only as scrambled hashes. Each brand's records are kept apart from every other brand's. Your footage is private and opens only through links that expire.</p>
 
   <h2>How long we keep it</h2>
-  <p>We keep your waitlist entry while the beta runs, or until you ask us to delete it.</p>
+  <ul>
+    <li><strong>Your account, your brand's records and your footage:</strong> until you delete your account, or ask us to delete them.</li>
+    <li><strong>Your waitlist entry:</strong> until you ask us to delete it, or delete your account.</li>
+    <li><strong>Backups:</strong> every night, and before each update to CMOKit, we copy the app's records so that we can recover from mistakes. Each copy is locked for 90 days and deleted after 91. Our host can also restore the app's databases to any point in the last 30 days. If we ever restore from a backup, we delete again everything that was deleted since it was made.</li>
+    <li><strong>Request logs:</strong> up to 7 days.</li>
+  </ul>
+
+  <h2>Your choices</h2>
+  <ul>
+    <li><strong>Download it:</strong> your account page at app.cmokit.ai lets you download what your brand's records hold.</li>
+    <li><strong>Delete it:</strong> you can delete your account yourself on your account page. <a href="/data-deletion/">Deleting your data</a> explains what that deletes and what it doesn't, and how to ask us instead.</li>
+    <li><strong>Disconnect an account:</strong> disconnecting Instagram, your Meta ad account or Luma on your account page deletes the token we keep for it. You can also remove CMOKit's access in that service's own settings.</li>
+    <li><strong>Correct it, or ask what we hold:</strong> write to <a href="mailto:hello@cmokit.ai">hello@cmokit.ai</a>.</li>
+  </ul>
+
+  <h2>Children</h2>
+  <p>CMOKit is for businesses and creators. It isn't meant for children under 13, and we don't knowingly collect information from them. If you believe a child has given us information, write to us and we'll delete it.</p>
 
   <h2>Changes</h2>
   <p>If we change this policy, we'll post the new version here with a new date.</p>

@@ -1,0 +1,46 @@
+---
+// How to delete what CMOKit holds about you: the data deletion instructions URL in Meta's app settings,
+// linked from the privacy policy. It says only what the app's delete (POST /account/delete in
+// cmokit/cmokit, ADR-0053) and a request by email actually do: change it when they change.
+import Page from '../layouts/Page.astro';
+
+const updated = 'December 11, 2026';
+---
+
+<Page title="Deleting your CMOKit data">
+  <article class="container"><div class="prose">
+  <h1>Deleting your CMOKit data</h1>
+  <p>Last updated {updated}</p>
+
+  <p>This page explains how to delete what CMOKit holds about you, including what came from Facebook or Instagram. Our <a href="/privacy/">privacy policy</a> describes what we hold.</p>
+
+  <h2>If you have a CMOKit account</h2>
+  <ol>
+    <li>Sign in at <a href="https://app.cmokit.ai">app.cmokit.ai</a>.</li>
+    <li>Under <strong>Delete your account</strong>, type <code>delete</code>.</li>
+    <li>Tap <strong>Delete my account</strong>.</li>
+  </ol>
+  <p>This deletes, straight away:</p>
+  <ul>
+    <li>Your sign-in: your account, the ways you sign in, and every session and token we issued you.</li>
+    <li>Each brand you're the only person on, with everything it holds: its brand context, pieces, footage, results, waitlist, boosts and connected accounts, including the Instagram and Meta tokens we keep.</li>
+    <li>From each brand you share with others: your place on it, the terms you accepted and your Claude's connection. The brand and what it holds stay with the others, and its history still shows the changes you made.</li>
+    <li>Your entry on CMOKit's own waitlist.</li>
+  </ul>
+  <p>It can't be undone. We keep a short note that the account was deleted, with scrambled forms of its email address and Instagram ID, so that a restore from backup deletes it again.</p>
+
+  <h2>If you don't have an account, or would rather ask us</h2>
+  <p>Write to <a href="mailto:hello@cmokit.ai">hello@cmokit.ai</a> from the email address you used, or tell us your Instagram username, and say what you'd like deleted. This covers a waitlist entry, an Instagram username we matched from your comments, and anything else we hold about you.</p>
+  <p>If you joined another brand's waitlist through CMOKit, or wrote to a brand on Instagram, that brand decides what it keeps. You can also ask it directly.</p>
+
+  <h2>Removing CMOKit's access to Facebook or Instagram</h2>
+  <p>Deleting your account deletes the access tokens we keep, so CMOKit can no longer reach your accounts. To also remove CMOKit from the list of apps with access, remove it in your Facebook or Instagram settings.</p>
+
+  <h2>What stays for a while</h2>
+  <ul>
+    <li><strong>Backups:</strong> copies of the app's records made before you deleted are locked for 90 days and deleted after 91. Our host can also restore the app's databases to any point in the last 30 days. If we ever restore one, we delete your account again.</li>
+    <li><strong>Request logs:</strong> up to 7 days.</li>
+    <li><strong>Copies outside CMOKit:</strong> what CMOKit showed your Claude stays in your Claude conversations, which you manage with Anthropic. What Meta's Pixel sent Meta from this site is handled by Meta.</li>
+  </ul>
+  </div></article>
+</Page>
