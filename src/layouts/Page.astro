@@ -35,7 +35,9 @@ const {
     {metaPixelId && (
       <script is:inline define:vars={{ metaPixelId }}>
       // Meta's Pixel base code: a PageView on every page, and a Lead when the waitlist form says a
-      // join succeeded (its cmokit:joined event), never on submit alone.
+      // join succeeded (its cmokit:joined event), never on submit alone. A browser that sends Global
+      // Privacy Control gets no Pixel at all, as the privacy policy says.
+      if (!navigator.globalPrivacyControl) {
       !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
       n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
       n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
@@ -44,6 +46,7 @@ const {
       fbq('init', metaPixelId);
       fbq('track', 'PageView');
       document.addEventListener('cmokit:joined', () => fbq('track', 'Lead'));
+      }
       </script>
     )}
   </head>
