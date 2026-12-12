@@ -36,6 +36,8 @@ Meta, through its Pixel, as the privacy policy says; don't link Google Fonts or 
   Reels and builds website audiences for retargeting.
 - It loads only when `metaPixelId` in `src/config.ts` holds the Pixel's ID from Meta Events Manager.
   The ID is public, not a secret.
+- It never loads for a browser that sends Global Privacy Control (`navigator.globalPrivacyControl`),
+  as the privacy policy says.
 - The privacy policy says the Pixel sends Meta no email address, so keep automatic advanced matching
   off in Events Manager, or change the policy and its date.
 
