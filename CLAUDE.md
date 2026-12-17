@@ -1,16 +1,16 @@
 # This site
 
-CMO Kit's marketing site at cmokit.ai: a static Astro site on GitHub Pages, with no Worker of its
+CMOKit's marketing site at cmokit.ai: a static Astro site on GitHub Pages, with no Worker of its
 own. `www.cmokit.ai` redirects to `cmokit.ai` through GitHub Pages.
 
-The home page holds the waitlist form. Every page is styled from CMO Kit's design system:
+The home page holds the waitlist form. Every page is styled from CMOKit's design system:
 `DESIGN.md` describes it, `src/styles/tokens.css` holds its tokens and `src/styles/site.css` its
 components. Fonts are self-hosted through Fontsource, so the only third party a visit reaches is
 Meta, through its Pixel, as the privacy policy says; don't link Google Fonts or any other host.
 
 ## The waitlist
 
-- The form and its script come from CMO Kit's account page at app.cmokit.ai, under Waitlist. It
+- The form and its script come from CMOKit's account page at app.cmokit.ai, under Waitlist. It
   posts to `https://app.cmokit.ai/join/<brand>`, which keeps the list in the hosted backend
   (ADR-0043 in cmokit/cmokit) and answers with the person's referral link: the page they joined on,
   with its query parameters and their code in `ref`.
@@ -18,7 +18,7 @@ Meta, through its Pixel, as the privacy policy says; don't link Google Fonts or 
   `https://cmokit.ai`. A page served from another address, including `www` or a local server, is
   refused.
 - The form is a funnel: join with an email, then the person's place and referral link, then a code
-  to comment on CMO Kit's Reels, which stays hidden until the hosted waitlist offers it. Keep the
+  to comment on CMOKit's Reels, which stays hidden until the hosted waitlist offers it. Keep the
   field names (`email`, and `website`, a field only bots fill in), every `data-cmokit-*` attribute
   and the script's logic as the account page gives them. Style it freely. The script fires `cmokit:joined` for any hook.
 - The script also counts the page as a visit, once a browser session (`sessionStorage`), posting
