@@ -1,6 +1,6 @@
-# CMO Kit's design system
+# CMOKit's design system
 
-The source of truth is CMO Kit's design system in Claude Design, which the product (cmokit/cmokit)
+The source of truth is CMOKit's design system in Claude Design, which the product (cmokit/cmokit)
 and this site share. This file is the site's copy of it. Tokens live in `src/styles/tokens.css` and
 every component in `src/styles/site.css` is built from them. When the look changes, change it in
 Claude Design first, then the token here, not a component.

@@ -1,4 +1,4 @@
-/* CMO Kit base styles and components, built only from tokens.css. DESIGN.md lists them. */
+/* CMOKit base styles and components, built only from tokens.css. DESIGN.md lists them. */
 
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
